@@ -25,7 +25,7 @@ Your app will include:
 
 ![Solution UI](../assets/solution-ui.png)
 
-Complete all of your work inside `src/App.jsx`.
+Complete all of your work inside `src/components/Form.jsx`.
 
 ## Lab exercises
 
@@ -69,14 +69,13 @@ Inside the function:
 
 1. Prevent the page from refreshing.
 2. Use the `formData` to add the user's book to the `books` array.  It should not replace any existing books.
+3. After adding a book, reset `formData` so both inputs become empty again.
 
 
 ### 7. Display the books
 
+Create a `Books` component.  Lift your `books` state to `App.jsx`.
+
 Use `map()` to display each book in the `books` array.
 
 Show the title and author.
-
-### Bonus: Clear the form
-
-After adding a book, reset `formData` so both inputs become empty again.
