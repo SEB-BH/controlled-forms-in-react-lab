@@ -1,6 +1,6 @@
 <h1>
   <span class="prefix"></span>
-  <span class="headline">Controlled Forms in React Lab</span>
+  <span class="headline">React Forms Lab</span>
 </h1>
 
 ## About

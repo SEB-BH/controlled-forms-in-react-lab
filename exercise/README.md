@@ -1,5 +1,5 @@
 <h1>
-  <span class="headline">Controlled Forms in React Lab</span>
+  <span class="headline">React Forms Lab</span>
   <span class="subhead">Exercise</span>
 </h1>
 
